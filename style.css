@@ -1,0 +1,91 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;500&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  text-align: center;
+  color: #f5f7ff;
+  transition: background 1.6s ease, color 0.8s ease;
+  padding: 3rem;
+}
+
+main {
+  max-width: 720px;
+  width: 100%;
+  animation: fade-in 1.8s ease forwards;
+  opacity: 0;
+}
+
+h1 {
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  margin-bottom: 1.6rem;
+  text-shadow: 0 0 18px rgba(255, 255, 255, 0.4);
+  animation: glow 3.2s ease-in-out infinite alternate;
+}
+
+p {
+  font-weight: 300;
+  letter-spacing: 0.18em;
+  opacity: 0;
+  animation: rebuild 1.4s ease forwards;
+  animation-delay: 3.4s;
+}
+
+body.morning {
+  background: linear-gradient(135deg, #fdf2f8, #fde68a);
+  color: #1f2937;
+}
+
+body.daytime {
+  background: linear-gradient(135deg, #bae6fd, #c7d2fe);
+  color: #0f172a;
+}
+
+body.evening {
+  background: linear-gradient(135deg, #fbcfe8, #a855f7);
+}
+
+body.night {
+  background: linear-gradient(135deg, #0f172a, #1e3a8a);
+}
+
+@keyframes fade-in {
+  from {
+    transform: translateY(28px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes glow {
+  from {
+    text-shadow: 0 0 12px rgba(255, 255, 255, 0.25);
+  }
+  to {
+    text-shadow: 0 0 34px rgba(255, 255, 255, 0.75);
+  }
+}
+
+@keyframes rebuild {
+  from {
+    opacity: 0;
+    letter-spacing: 0.08em;
+  }
+  to {
+    opacity: 1;
+    letter-spacing: 0.18em;
+  }
+}
