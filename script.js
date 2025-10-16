@@ -1,13 +1,15 @@
 document.addEventListener("DOMContentLoaded", () => {
-  const title = document.getElementById("title");
-  const subtitle = document.getElementById("subtitle");
-  const english = "Born from silence, rebuilt by code.";
-  const japanese = "沈黙から生まれ、コードによって再構築された。";
+  const title = document.getElementById("typing-title");
+  const subtitle = document.querySelector(".hero-subtitle .jp");
+  const primary = "静寂から生まれ、コードで未来を紡ぐ。";
+  const secondary = "Born from silence, rebuilt by code.";
 
   setBackground();
-  typewriter(title, english, () => {
-    subtitle.style.opacity = 1;
-    typewriter(subtitle, japanese);
+  typewriter(title, primary, () => {
+    if (subtitle) {
+      subtitle.classList.add("visible-subtitle");
+      subtitle.textContent = secondary;
+    }
   });
 });
 
@@ -26,6 +28,10 @@ function setBackground() {
 }
 
 function typewriter(element, text, onComplete) {
+  if (!element) {
+    if (typeof onComplete === "function") onComplete();
+    return;
+  }
   element.textContent = "";
   let index = 0;
   const timer = setInterval(() => {

@@ -41,6 +41,15 @@ p {
   animation-delay: 3.4s;
 }
 
+.hero-subtitle .jp {
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
+
+.hero-subtitle .jp.visible-subtitle {
+  opacity: 1;
+}
+
 body.morning {
   background: linear-gradient(135deg, #fdf2f8, #fde68a);
   color: #1f2937;
