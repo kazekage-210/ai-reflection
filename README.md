@@ -1,5 +1,18 @@
-# AI Reflection 🌙
-> 静的でも、心は動く。
+# AI Reflection 🌙  
+Born from silence, rebuilt by code.  
+沈黙から生まれ、コードによって再構築された。
 
-Minimal portfolio built with HTML/CSS/JS (3 files).
-Live: https://kazekage-210.github.io/ai-reflection/
+---
+
+## About  
+GitHub Pages用に作りました。
+
+---
+
+## Live  
+🔗 https://kazekage-210.github.io/ai-reflection/
+
+---
+
+## Author  
+Created by kazekage-210
