@@ -3,15 +3,181 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="静けさから生まれコードで再構築されるミニマルなポートフォリオ。" />
+  <meta name="description" content="静寂とコードで紡ぐサイバーパンクなミニマルポートフォリオ。" />
   <title>Born from silence, rebuilt by code.</title>
   <link rel="stylesheet" href="style.css" />
 </head>
-<body>
+<body data-theme="dark">
+  <div id="cursor-glow" aria-hidden="true"></div>
+  <header class="site-header reveal">
+    <nav class="nav">
+      <a class="brand" href="#hero">静寂のポートフォリオ</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button class="theme-toggle" type="button" aria-label="テーマ切り替え">
+        <span class="theme-icon" aria-hidden="true"></span>
+      </button>
+    </nav>
+  </header>
+
   <main>
-    <h1 id="title"></h1>
-    <p id="subtitle"></p>
+    <section id="hero" class="section hero reveal">
+      <div class="hero-inner">
+        <h1 id="typing-title" class="typing-title" aria-live="polite"></h1>
+        <p class="hero-subtitle">
+          <span class="en">Born from silence, rebuilt by code.</span>
+          <span class="jp">沈黙から生まれ、コードによって再構築された。</span>
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn-primary">View Projects</a>
+          <a href="#contact" class="btn-secondary">Say Hello</a>
+        </div>
+      </div>
+      <div class="scroll-indicator" aria-hidden="true">
+        <span></span>
+      </div>
+    </section>
+
+    <section id="about" class="section about reveal">
+      <div class="section-heading">
+        <h2>About</h2>
+        <p>無名のまま、静かに創造を続けるフロントエンドクラフター。</p>
+      </div>
+      <div class="about-content">
+        <div class="about-text">
+          <p>
+            都市のノイズを遮断し、コードとデザインで静寂を構築する。感情を最小単位へ削ぎ落とし、
+            光と陰影のコントラストで体験を再構築することに魅せられている。
+          </p>
+          <p>
+            設計と思索を重ね、余白を活かしたUIで没入感を生み出す。触れた瞬間に伝わる心拍と、
+            余韻として残る静けさをデジタルに刻みたい。
+          </p>
+        </div>
+        <div class="skills">
+          <div class="skill">
+            <div class="skill-label">
+              <span>Interface Architecture</span>
+              <span>90%</span>
+            </div>
+            <div class="skill-bar">
+              <span style="width: 90%"></span>
+            </div>
+          </div>
+          <div class="skill">
+            <div class="skill-label">
+              <span>Creative Coding</span>
+              <span>85%</span>
+            </div>
+            <div class="skill-bar">
+              <span style="width: 85%"></span>
+            </div>
+          </div>
+          <div class="skill">
+            <div class="skill-label">
+              <span>System Design</span>
+              <span>80%</span>
+            </div>
+            <div class="skill-bar">
+              <span style="width: 80%"></span>
+            </div>
+          </div>
+        </div>
+        <div class="tech-tags" aria-label="技術スタック">
+          <span>#TypeScript</span>
+          <span>#React</span>
+          <span>#Next.js</span>
+          <span>#CSS</span>
+          <span>#Three.js</span>
+          <span>#WebGL</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects reveal">
+      <div class="section-heading">
+        <h2>Projects</h2>
+        <p>静寂と余白を基調とした実験的プロジェクト。マウスの軌跡と光の粒子が交差する。</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <h3>Echo Layers</h3>
+          <p>都市の反響音を可視化し、ユーザー操作で音の層を再構築するインタラクティブUI。</p>
+          <div class="project-actions">
+            <a href="#" class="btn-link">GitHub</a>
+            <a href="#" class="btn-link">Live Demo</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <h3>Silent Flux</h3>
+          <p>薄暗いフラクタルの中で、光が流体のように巡る可視化ダッシュボード。</p>
+          <div class="project-actions">
+            <a href="#" class="btn-link">GitHub</a>
+            <a href="#" class="btn-link">Live Demo</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <h3>Neon Pause</h3>
+          <p>日常の停止をテーマにしたウェブインスタレーション。音声入力とシンクロ。</p>
+          <div class="project-actions">
+            <a href="#" class="btn-link">GitHub</a>
+            <a href="#" class="btn-link">Live Demo</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <h3>Quiet Grid</h3>
+          <p>ビジュアルノイズを排除し、情報を再配置するレスポンシブグリッドシステム。</p>
+          <div class="project-actions">
+            <a href="#" class="btn-link">GitHub</a>
+            <a href="#" class="btn-link">Live Demo</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact reveal">
+      <div class="section-heading">
+        <h2>Contact</h2>
+        <p>振動を抑え、静かにメッセージを送ってください。</p>
+      </div>
+      <div class="contact-content">
+        <div class="social-links">
+          <a href="https://github.com/" aria-label="GitHub">
+            <span class="icon">GH</span> GitHub
+          </a>
+          <a href="https://twitter.com/" aria-label="Twitter">
+            <span class="icon">X</span> Twitter
+          </a>
+          <a href="mailto:hello@example.com" aria-label="Email">
+            <span class="icon">@</span> Email
+          </a>
+        </div>
+        <form class="contact-form" novalidate>
+          <div class="form-field">
+            <label for="name">Name</label>
+            <input id="name" type="text" name="name" placeholder="Your name" />
+          </div>
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input id="email" type="email" name="email" placeholder="you@example.com" />
+          </div>
+          <div class="form-field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Share your quiet thoughts"></textarea>
+          </div>
+          <button type="submit" class="btn-primary">Send Message</button>
+        </form>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer reveal">
+    <p>© <span id="year"></span> Quietly Crafted Interfaces.</p>
+  </footer>
+
   <script src="script.js"></script>
 </body>
 </html>
